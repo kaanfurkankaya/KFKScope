@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><Version>1.4.0</Version>
+    <AssemblyName>KFKScope</AssemblyName><RootNamespace>ScopeDesk</RootNamespace>
+    <Product>KFKScope</Product><Title>KFKScope</Title><Company>KFKScope</Company><Description>TPS2012B ekran, dalga ve ayar aktarımı</Description>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>scope.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="../ScopeDesk.Core/ScopeDesk.Core.csproj" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Samples/*.bmp" /></ItemGroup>
+</Project>

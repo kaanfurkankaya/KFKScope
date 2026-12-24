@@ -1,0 +1,155 @@
+{
+  "PreparedAt": "2026-10-16T22:45:49.1875638+03:00",
+  "Origin": "Local Windows Driver Store; pnputil /export-driver",
+  "Packages": [
+    {
+      "Family": "FTDI bus",
+      "PublishedName": "oem112.inf",
+      "Version": "2.12.36.20"
+    },
+    {
+      "Family": "FTDI port",
+      "PublishedName": "oem109.inf",
+      "Version": "2.12.36.20"
+    },
+    {
+      "Family": "WCH CH340/CH341",
+      "PublishedName": "oem118.inf",
+      "Version": "3.9.2024.9"
+    },
+    {
+      "Family": "CP210x",
+      "PublishedName": "oem15.inf",
+      "Version": "11.5.0.417"
+    }
+  ],
+  "Files": [
+    {
+      "Path": "CH341PORTSA64.DLL",
+      "Bytes": 83344,
+      "SHA256": "16AD9A058DF6B58CE8259E086275B81F663F43202A2B7F0DA7A634C356203E1D"
+    },
+    {
+      "Path": "CH341PT.DLL",
+      "Bytes": 59760,
+      "SHA256": "4FAE54A4CC5CBFD5BD0A59B6AFF3F888BEBEB3C78521DADCDD1247B40012C580"
+    },
+    {
+      "Path": "CH341PTA64.DLL",
+      "Bytes": 78168,
+      "SHA256": "9F8B6DBE2B81A720184F0A0A269E17A90ED6DA9ECBB3FA3D9FA32D2B95AB1ADC"
+    },
+    {
+      "Path": "CH341S64.SYS",
+      "Bytes": 84864,
+      "SHA256": "A8CB7CF5050F9D14106B27D45D50DFB85F6CB119C0E871E673743AD62ECAEED0"
+    },
+    {
+      "Path": "CH341SER.CAT",
+      "Bytes": 14494,
+      "SHA256": "B44F551843D0E36319AB4E911D4579A866B175201980DAA9E8973919AD3FB1FE"
+    },
+    {
+      "Path": "ch341ser.inf",
+      "Bytes": 9331,
+      "SHA256": "FB573086EE1B6F65D68A330CC4B48350439E3327C85292FC455B3588DFF053A3"
+    },
+    {
+      "Path": "ftdibus.cat",
+      "Bytes": 26691,
+      "SHA256": "B5376AE984033E0A503B793E31121F3208453A505BF9AC150F466690504782EF"
+    },
+    {
+      "Path": "ftdibus.inf",
+      "Bytes": 33850,
+      "SHA256": "9C8C5F39953965E7AC205826346898F974BD0916D487528C5D7925BA122B98A2"
+    },
+    {
+      "Path": "ftdiport.cat",
+      "Bytes": 25846,
+      "SHA256": "134B692A4AF2148D60C6E1874FA6E6AF12507B3C5DC64A2A568E44EC1D64FE9F"
+    },
+    {
+      "Path": "ftdiport.inf",
+      "Bytes": 19728,
+      "SHA256": "EF52D16FC306BBAAB384C767E5B8C4C7BABCF622099FDA9CB8D9D72651760209"
+    },
+    {
+      "Path": "silabser.cat",
+      "Bytes": 13865,
+      "SHA256": "D493D2E286E9B4DA229A118F85A22E62E644ABB97863E44D99D07AACAB60028F"
+    },
+    {
+      "Path": "silabser.inf",
+      "Bytes": 13721,
+      "SHA256": "6177A9288DF60AF71FFED532C05D69CE545BF7A60E83517117DBDC3F7B75E7B3"
+    },
+    {
+      "Path": "amd64\\ftbusui.dll",
+      "Bytes": 170056,
+      "SHA256": "793608C0DEF83F2D4070274D12E68444EC464E7129CE813BA3EC98BFF4F14FFA"
+    },
+    {
+      "Path": "amd64\\ftcserco.dll",
+      "Bytes": 76872,
+      "SHA256": "97ADE3F76A3A89121360B6C6A68D110B4C6F4BFD749695A552F87D117C0C851A"
+    },
+    {
+      "Path": "amd64\\ftd2xx64.dll",
+      "Bytes": 808568,
+      "SHA256": "52260F7751FBC545573CA29E4C27BFE005A97A98E9A7E5C28B77735568D6C5D5"
+    },
+    {
+      "Path": "amd64\\ftdibus.sys",
+      "Bytes": 152608,
+      "SHA256": "FC2CDDED48974852BE35D7C8BDE565514CFEC5F224AB3B85642B36D68A03BB5C"
+    },
+    {
+      "Path": "amd64\\FTLang.dll",
+      "Bytes": 276552,
+      "SHA256": "4FB0E49C8B4FABEEAF6B84021504D5FF8FD207683272DB74D178BE72228E7232"
+    },
+    {
+      "Path": "amd64\\ftser2k.sys",
+      "Bytes": 101520,
+      "SHA256": "404DCB68B1FBF686388BBAD3BCBCFFCDA2662D436F45716690B452E9FF909F8E"
+    },
+    {
+      "Path": "amd64\\ftserui2.dll",
+      "Bytes": 67144,
+      "SHA256": "407B7F5E2EEDD1E1BE754DF66EB249DFE674F8FE0A67D1A0D5942F3CCC6B3BEB"
+    },
+    {
+      "Path": "i386\\ftd2xx.dll",
+      "Bytes": 454264,
+      "SHA256": "1BD207779A612B6A37D0EFEF7B623F6F72966BECF059DE4008E801841C12ABEC"
+    },
+    {
+      "Path": "x64\\silabser.sys",
+      "Bytes": 156904,
+      "SHA256": "CA644642C189A216D67E4073F099A8768811D93A0257EFD48DC3FC687A9390AF"
+    }
+  ],
+  "CatalogSignatures": [
+    {
+      "Path": "CH341SER.CAT",
+      "Status": "Valid",
+      "Signer": "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    },
+    {
+      "Path": "ftdibus.cat",
+      "Status": "Valid",
+      "Signer": "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    },
+    {
+      "Path": "ftdiport.cat",
+      "Status": "Valid",
+      "Signer": "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    },
+    {
+      "Path": "silabser.cat",
+      "Status": "Valid",
+      "Signer": "CN=Microsoft Windows Hardware Compatibility Publisher, O=Microsoft Corporation, L=Redmond, S=Washington, C=US"
+    }
+  ]
+}

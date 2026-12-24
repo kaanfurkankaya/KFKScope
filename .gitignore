@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+tmp/
+Uygulama/
+dist/
+.vs/
+Kayitlar/*
+!Kayitlar/.gitkeep
+*.lnk
+drivers/*Raporu.txt
+drivers/*.log
